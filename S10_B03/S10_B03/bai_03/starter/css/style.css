@@ -29,7 +29,6 @@ ul {
 }
 .site-header {
 display: flex;
-flex-direction: column;
 flex-wrap: wrap;
 align-items: center;
 gap: 16px;
